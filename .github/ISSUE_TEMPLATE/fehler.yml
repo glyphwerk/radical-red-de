@@ -1,0 +1,31 @@
+name: Fehler melden
+description: Falscher Text, abgeschnittene Zeile, Grafikfehler oder Absturz
+labels: ["offen"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Steht unten rechts auf dem Titelbild
+      placeholder: DE v1.0.33
+    validations:
+      required: true
+  - type: input
+    id: ort
+    attributes:
+      label: Wo im Spiel?
+      placeholder: Azuria City, Mann neben der Arena
+    validations:
+      required: true
+  - type: textarea
+    id: fehler
+    attributes:
+      label: Was stimmt nicht?
+      description: Ein Bild hilft sehr. Einfach hier hineinziehen.
+    validations:
+      required: true
+  - type: input
+    id: emulator
+    attributes:
+      label: Emulator oder Gerät
+      placeholder: mGBA am PC
