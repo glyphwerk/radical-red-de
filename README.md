@@ -6,7 +6,7 @@
 
 Radical Red ist Kanto in schwer, mit Pokémon bis zur neunten Generation. Das Original ist von **soupercell** und **koala4**. Hier gibt es nur die deutsche Übersetzung, als Patch. Wir sind Fans und gehören nicht zum Team des Originals.
 
-**[Patch herunterladen](https://github.com/glyphwerk/radical-red-de/releases/latest)**
+**[Im Browser patchen](https://glyphwerk.github.io/de/patcher/#radical-red)** oder [Patch-Datei herunterladen](https://github.com/glyphwerk/radical-red-de/releases/latest)
 
 | | | |
 |---|---|---|
@@ -16,8 +16,8 @@ Radical Red ist Kanto in schwer, mit Pokémon bis zur neunten Generation. Das Or
 ## So geht's
 
 1. Du brauchst eine eigene ROM von **Pokémon FireRed (USA), Version 1.0**. MD5: `e26ee0d44e809351c8ce2d73c7400cdd`. Radical Red musst du vorher nicht patchen, das steckt im Patch schon mit drin.
-2. Lade `radicalred_v41_de-1.0.33.bps` aus dem [neuesten Release](https://github.com/glyphwerk/radical-red-de/releases/latest).
-3. Öffne einen Patcher, zum Beispiel [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) im Browser oder Flips am PC. Wähle deine ROM und den Patch.
+2. Öffne den [Glyphwerk-Patcher](https://glyphwerk.github.io/de/patcher/#radical-red), wähle deine ROM und speichere das Ergebnis. Das geht auch am Handy, und deine Datei wird nicht hochgeladen.
+3. Lieber ohne Browser? Dann lade `radicalred_v41_de-1.0.33.bps` aus dem [neuesten Release](https://github.com/glyphwerk/radical-red-de/releases/latest) und nimm zum Beispiel Flips.
 4. Die fertige Datei hat die MD5 `03439864f3879f5d90284879b0cc9785`. Fang am besten einen neuen Spielstand an.
 
 ROMs gibt es hier nicht, bitte frag auch nicht danach.
