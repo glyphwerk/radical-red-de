@@ -1,6 +1,6 @@
 # Pokémon Radical Red auf Deutsch
 
-**Beta DE v1.0.33 für Radical Red 4.1**
+**Beta DE v1.0.38 für Radical Red 4.1**
 
 ![Deutsches Titelbild](bilder/titel.png)
 
@@ -17,8 +17,8 @@ Radical Red ist Kanto in schwer, mit Pokémon bis zur neunten Generation. Das Or
 
 1. Du brauchst eine eigene ROM von **Pokémon FireRed (USA), Version 1.0**. MD5: `e26ee0d44e809351c8ce2d73c7400cdd`. Radical Red musst du vorher nicht patchen, das steckt im Patch schon mit drin.
 2. Öffne den [Glyphwerk-Patcher](https://glyphwerk.github.io/de/patcher/#radical-red), wähle deine ROM und speichere das Ergebnis. Das geht auch am Handy, und deine Datei wird nicht hochgeladen.
-3. Lieber ohne Browser? Dann lade `radicalred_v41_de-1.0.33.bps` aus dem [neuesten Release](https://github.com/glyphwerk/radical-red-de/releases/latest) und nimm zum Beispiel Flips.
-4. Die fertige Datei hat die MD5 `03439864f3879f5d90284879b0cc9785`. Fang am besten einen neuen Spielstand an.
+3. Lieber ohne Browser? Dann lade `radicalred_v41_de-1.0.38.bps` aus dem [neuesten Release](https://github.com/glyphwerk/radical-red-de/releases/latest) und nimm zum Beispiel Flips.
+4. Die fertige Datei hat die MD5 `ff092da0b0ae77f03bc3b380f0f0c254`. Einen Spielstand aus DE v1.0.33 kannst du weiterspielen.
 
 ROMs gibt es hier nicht, bitte frag auch nicht danach.
 
@@ -28,19 +28,16 @@ Rund 12.780 Texte, dazu Menüs, Kampftexte, Attacken, Fähigkeiten und Items mit
 
 ## Wie weit ist es geprüft?
 
-- **Vom Start bis zum zweiten Orden** durchgespielt, von einem Spielbot und ohne Schummeln. Dabei ist nichts abgestürzt.
+- **Vom Start bis zum zweiten Orden** durchgespielt, von einem Spielbot und ohne Schummeln. Dabei ist nichts abgestürzt. Das war die Fassung 1.0.33, danach haben wir vor allem Texte verbessert.
 - Alle 742 Trainerkämpfe sind in einer früheren Fassung einmal gestartet, auch ohne Absturz.
 - **Ab Orania City** ist alles übersetzt, aber noch nicht am Stück gespielt. Hier hilfst du uns am meisten.
 - Tauschen und Kämpfen mit Linkkabel haben wir noch nicht probiert.
 
 ## Das wissen wir schon
 
-- Azuria City: Beim Mann neben der Arena laufen zwei Zeilen rechts aus dem Textkasten.
-- Raid-Auswahl: Der Hinweis unten links ist abgeschnitten.
-- Kampf: Es steht „Garadoss Bedroher“ da, richtig wäre „Garados’ Bedroher“.
-- Bei sehr vollen Zeilen ist der rote Weiter-Pfeil angeschnitten.
+Zurzeit ist uns kein offener Fehler bekannt. Was gemeldet wurde und was mit dem nächsten Update kommt, steht auf Discord unter „radical-red-bekannte-fehler“.
 
-Das kommt mit dem nächsten Update. Wir sammeln Fehler und beheben sie gebündelt, Abstürze sofort.
+Wir sammeln Fehler und beheben sie gebündelt, Abstürze sofort.
 
 ## Fehler gefunden?
 
